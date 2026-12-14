@@ -1,5 +1,5 @@
 // غيّر رقم الإصدار عند كل تعديل على الملفات ليصل التحديث للهاتف
-const V = 'tg-v3';
+const V = 'tg-v4';
 const FILES = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
